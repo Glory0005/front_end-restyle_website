@@ -1,0 +1,196 @@
+html,body{
+	margin:0;
+	padding:0;
+}
+
+body{
+	background: #B9D6F2;
+	color: #000000;
+	font: 16px/28px;
+	font-family: 'Source Sans Pro', sans-serif;
+	line-height:22px;
+}
+
+h1,h2{
+	font-weight:normal;
+	font: 16px/28px;
+	text-align: center;
+}
+
+h2{
+	font-family: 'Open Sans', sans-serif;
+	font-weight:normal;font: 35px;
+	margin: 15px;
+}
+
+a{
+	color:#21aabd;
+	text-decoration:none;
+}
+a:hover{
+	color:#333;
+	text-decoration:underline;
+}
+
+p{
+	font-family:'Roboto', sans-serif;
+	 font-size: 16px;
+}
+
+#container	{
+	width: 960px;
+	margin: 0 auto;
+	background:#B9D6F2;
+}
+		
+/*** Header ***/
+		
+#header	{
+	width:920px;
+    padding:20px;
+    background:#061A40;
+    position:relative;
+    display:flex;
+    align-items:center;
+}
+	
+#header h1 {
+	color:white;
+    font-size:42px;
+    margin:0;
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.menu{
+    margin-left:auto;
+    display:flex;
+    gap:15px;
+}
+
+.menu a {
+	background:#0353A4;
+    color:white;
+    padding:12px 22px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    background: #7699D4;
+    color:white;
+    text-decoration:none;
+	transform:scale(1.05);
+}
+	
+/*** Immagine ***/
+#immagine {
+	width:920px;
+	height:400px;
+	padding:20px;
+	margin-top:8px;
+	clear:both;
+	background:#fff;
+	border-radius: 20px;
+}
+
+/*** Contenuto evi ***/
+.item-evi {
+	width:270px;
+	padding:15px;
+	margin:10px;
+	float:left;
+	background: #fff;
+	border-radius: 35px; 
+	text-align: center;
+}
+
+.item-evi:hover {
+	transition:0.5s;
+	transform:scale(1.05);
+}
+
+/*** Titolo evi ***/
+.titolo-evi	{
+	width:100%;
+	padding:2px;
+	background: #0353A4;
+	color:#fff;border-radius: 40px;
+	text-align: center;
+}
+		
+/*** Messaggio ***/
+#mes-full	{
+	width:920px;
+	padding:20px;
+	clear:both;
+	background: #006DAA;
+	color:#fff;
+}	
+
+#mes-full p {
+	font-family:'Quintessential';
+	text-transform:uppercase;
+	font-weight:normal;
+	font-size: 28px;
+}				
+		
+/*** Contenuto ***/
+#content{
+	width:920px;
+	height: 380px;
+	margin:12px; 
+	padding:10px;
+	float:left;
+	background-color: #fff;
+	border-radius: 10px
+}
+
+#content .articolo	{
+	border-bottom:1px solid #eee;
+	min-height:190px;padding:0px 0 10px 0;
+	text-align: center;
+}
+
+#content .articolo img{
+	float:left;
+	margin: 0 20px 0 0; 
+	width: 300px; 
+	height: 170px;
+	border-radius: 10px
+}
+
+#content .sfondo-articolo{
+	background-color: #0353A4;
+	color: #fff;
+	border-radius: 10px;
+	width: 590px;
+	height: 170px; 
+	float: right;
+}
+
+#content .last	{
+	border-bottom:none;
+}
+	
+/*** Footer ***/
+#footer	{
+	width:920px;
+	padding-top:10px;
+	padding-bottom:10px;
+	clear:both;
+	background: #003559;
+	color:#fff; 
+	text-align: center;
+}
+		
+/* Clear */
+.clear{
+	width:100%;
+	clear:both;
+	height:1px;
+	background:#eee;
+}
